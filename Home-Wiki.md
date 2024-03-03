@@ -17,3 +17,11 @@
 
   Take a look at [Sudoku's wiki](https://github.com/tjackson185/Sudoku/wiki) to learn more about the source code and even play the game. 
 ***
+
+**Resistor-Calculator**
+
+  Whether building a circuit you'll probably need a resistor or you may have a pile of resistors
+  and you need to know what the resistance value.  The Resistor Calculator could come in handy.
+
+  Visit [Resistor-Calculator Wiki ](https://github.com/tjackson185/Resistor-Calculator/wiki)to find out more about how it works.
+***
