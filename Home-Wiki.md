@@ -1,7 +1,10 @@
 # Home Wiki
 
-***
+### Overview 
 
+  This is a collection of projects and examples. Most of which are not finished 
+  and just need a little polishing and can be used as a scaffolding for a better version.  
+***
 **Eleven Ball**
 
   A Game were the player selects a number of pool balls totaling eleven.
